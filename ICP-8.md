@@ -1,0 +1,5 @@
+![image](https://github.com/Aliyah03/BigData/assets/91157891/7e3d2cdb-ac79-419e-95fd-d9011d71af8b)
+![image](https://github.com/Aliyah03/BigData/assets/91157891/65cb1279-8631-44b8-b593-f0267ddd87b2)
+![image](https://github.com/Aliyah03/BigData/assets/91157891/e9f077a4-e271-4cdd-9bb5-ab8edb66d89f)
+![image](https://github.com/Aliyah03/BigData/assets/91157891/ae6585ef-2159-46af-ba9a-659bd4b5483f)
+![image](https://github.com/Aliyah03/BigData/assets/91157891/ab53a170-f959-447a-b9ca-386db71250de)
